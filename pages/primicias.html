@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Primicias Arca</title>
+</head>
+
+<body>    
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" title="Ir a la Página Principal"><img src="../img/arca-logo.png" alt="Logo de Arcángel" class="navbar-logo"></a>
+            <ul class="navbar-options">
+                <li><a href="../index.html">INICIO</a></li>
+                <li><a href="discografia.html">DISCOGRAFÍA</a></li>
+                <li><a href="giras.html">GIRAS</a></li>
+                <li><a href="premios.html">PREMIOS</a></li>
+                <li><a href="#">PRIMICIAS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <div class="barra-de-titulo">
+                <h1 class="titulo-centrado">PRIMICIAS DE ARCÁNGEL</h1>
+            </div>
+
+            <div>
+                <h2 class="contenido-general form-primicia">¿Deseas saber más de La Marash?</h2>
+                <p class="contenido-general">De ser así y deseas estar al tanto de la nuevas canciones y los nuevos conciertos de Arcángel suscríbase de manera gratuita a nuestro servicio de mensajes con lo último de La Maravilla.</p>
+
+                <p class="contenido-general form-primicia">Precios Aproximados de las entradas a los Conciertos de Arcángel</p>
+                <table border="">
+                    <th>
+                        <td>Concierto en Lima</td>
+                        <td>Concierto en Piura</td>
+                        <td>Concierto en Cuzco</td>
+                        <td>Concierto en Loreto</td>
+                        <td>Concierto en Apurimac</td>
+                        <td>Concierto en Tacna</td>
+                    </th>
+                    <tr>
+                        <td>Popular Norte</td>
+                        <td>S/.30</td>
+                        <td>S/.25</td>
+                        <td>S/.20</td>
+                        <td>S/.15</td>
+                        <td>S/.10</td>
+                        <td>S/.5</td>
+                    </tr>
+                    <tr>
+                        <td>Popular Sur</td>
+                        <td>S/.30</td>
+                        <td>S/.25</td>
+                        <td>S/.20</td>
+                        <td>S/.15</td>
+                        <td>S/.10</td>
+                        <td>S/.5</td>
+                    </tr>
+                    <tr>
+                        <td>Oriente</td>
+                        <td>S/.85</td>
+                        <td>S/.80</td>
+                        <td>S/.75</td>
+                        <td>S/.70</td>
+                        <td>S/.65</td>
+                        <td>S/.60</td>
+                    </tr>
+                    <tr>
+                        <td>Occidente</td>
+                        <td>S/.140</td>
+                        <td>S/.135</td>
+                        <td>S/.130</td>
+                        <td>S/.125</td>
+                        <td>S/.120</td>
+                        <td>S/.115</td>
+                    </tr>
+                    <tr>
+                        <td>Palco</td>
+                        <td>1500</td>
+                        <td>1400</td>
+                        <td>1300</td>
+                        <td>1200</td>
+                        <td>1100</td>
+                        <td>1000</td>
+                    </tr>
+                </table>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="barra-de-titulo">
+                <h2 class="titulo-centrado">Registro para recibir lo más nuevo de La Maravilla</h2>
+            </div>
+
+            <div>
+                <article>
+                    <h3 class="contenido-general form-primicia">Complete los siguientes recuadros para suscribirse de manera gratuita al servicio de mensajes:</h3>
+                    <form action="" method="post" id="formulario-contacto" enctype="multipart/form-data">
+                        <div>
+                            <label for="nombres" class="contenido-general">Nombre(s):</label>
+                            <input type="text" id="nombres" name="nombres" required minlength="3" placeholder="Ingrese su(s) nombre(s)">
+                        </div>
+                        <div>
+                            <label for="apellidos" class="contenido-general">Apellido(s):</label>
+                            <input type="text" id="apellidos" name="apellidos" required minlength="4" placeholder="Ingrese su(s) apellido(s)">
+                        </div>
+                        <div>
+                            <label for="nacionalidad" class="contenido-general">Selecciona tu nacionalidad:</label>
+                            <select name="nacionalidad" id="nacionalidad" required>
+                                <option value="peru">Perú</option>
+                                <option value="argentina">Argentina</option>
+                                <option value="colombia">Colombia</option>
+                                <option value="chile">Chile</option>
+                                <option value="uruguay">Uruguay</option>
+                                <option value="ecuador">Ecuador</option>
+                                <option value="bolivia">Bolivia</option>
+                                <option value="paraguay">Paraguay</option>
+                                <option value="espana">España</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="email" class="contenido-general">E-Mail:</label>
+                            <input type="email" id="e-mail" name="e-mail" required placeholder="ejemplo@ejemplo.com">
+                        </div>
+                        <div>
+                            <label for="contrasena" class="contenido-general">Contraseña:</label>
+                            <input type="password" id="contrasena" name="contrasena" required minlength="8" placeholder="Ingrese su contraseña">
+                            <p class="contenido-general">La contraseña debe tener mínimo 8 caracteres</p>
+                        </div>
+                        <div>
+                            <input type="file">
+                        </div>
+                        <input type="submit" value="Enviar Formulario">
+                    </form>                    
+                </article>
+    
+                <article>
+                    <h3 class="contenido-general form-primicia">En caso de tener algún comentario o recomendación del servicio brindado, no dude en dejárnoslo saber para conocer su opinión y mejorar</h3>
+                    <form action="" method="post" id="comentarios-y-recomendaciones" enctype="multipart/form-data">
+                        <div>
+                            <label for="comentarios_recomendacion" class="contenido-general">Deposite su comentario y/o recomendación en el recuadro inferior</label>
+                            <div>
+                                <textarea name="comentarios_recomendacion" id="comentarios_recomendacion" cols="40" rows="10" placeholder="Comentarios o Recomendaciones"></textarea>
+                            </div>
+                        </div>
+                        <input type="submit" value="Enviar Formulario">
+                        <input type="reset" value="Reiniciar Comentarios">
+                    </form>
+                </article>
+            </div>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <article>
+                <a href="https://www.facebook.com/profile.php?id=100043963667365" title="Ir a la Página de Facebook de Arcángel" target="_blank"><img src="../img/logo-de-fb.png" alt="Logo de Facebook que te envía a la Página de Arcángel en Facebook" class="logos-redes"></a>
+                <a href="https://www.instagram.com/arcangel/" title="Ir a la Página de Instagram de Arcángel" target="_blank"><img src="../img/logo-de-instagram.png" alt="Logo de Instagram que te envía a la Página de Arcángel en Instagram" class="logos-redes"></a>
+                <a href="https://www.youtube.com/@Arcangel" title="Ir a la Página de YouTube de Arcángel" target="_blank"><img src="../img/logo-de-youtube.png" alt="Logo de YouTube que te envía a la Página de Arcángel en YouTube" class="logos-redes"></a>
+            </article>
+        </section>
+    </footer>
+
+</body>
+</html>
